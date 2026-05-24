@@ -1,0 +1,97 @@
+===============================
+ALU CUSTOMER SERVICE EXPORT
+Generated: 2026-05-20 
+Server Region: Kigali-RW-03
+===============================
+
+Case ID: RW-SEC-8821
+Name: Diane Muhimpundu
+Department: Admissions
+
+Primary Email: muhi.diane@alueducation.com
+Secondary Email: diane.m@alumni.alueducation.com
+SI Contact: d.muhimpundu@si.alueducation.com
+
+Recovery Email:
+diane.muhimpundu@gmail.com
+
+Invalid Emails Detected:
+diane@@gmail..com
+admin#mail.com
+beni@invalid
+samuel@alueducation
+internet.user@si@alueducation.com
+
+Phone Numbers:
++250 788 123 467
++1 (202) 555-0182
+0788-555-232
+250788925543
+
+Emergency Contact:
+Name: Eric Niyonsaba
+Phone: +250 722 444 999
+
+Web Portals:
+https://www.alueducation.com
+http://portal.alueducation.com/login
+https://si.alueducation.com/dashboard
+https://payments.example.org/checkout?id=88821
+
+Broken URLs:
+htp://broken-link
+www.invalid-url
+https//missingcolon.com
+
+Payment Information:
+Card Used: 4539-4512-0398-7356
+Backup Card: 5500 0000 0000 0004
+Old Card: 4111111111111111
+
+Invalid Card Entries:
+1234-1238-ABCD-1111
+9999-9999
+CARD: XXXX-XXXX-XXXX-4444
+
+Meeting Times:
+09:45
+02:30 PM
+7:15 PM
+12:00 AM
+05:21 PM
+07:59 PM
+
+Hashtags:
+#ALU
+#AfricanLeadership
+#TechSupport2026
+
+Currency Records:
+USD $1,000
+RWF 1,440,000
+EUR 861.40 
+
+
+HTML Snippets:
+<div class="user-profile">Active</div>
+<a href="https://alueducation.com">ALU Website</a>
+
+Suspicious Inputs:
+<script>alert('hack')</script>
+<script>window.location='http://malicious-site.com'</script>
+
+
+
+SQL Injection Attempts:
+DROP TABLE users;
+SELECT * FROM admin WHERE username='admin' --;
+
+Malformed HTML:
+<<div>>
+<a href='broken-link'
+
+Notes:
+Client reported login failure after password reset.
+User attempted access from multiple IP addresses.
+Security review recommended for suspicious activity.
+Temporary credentials issued at 02:14 AM.

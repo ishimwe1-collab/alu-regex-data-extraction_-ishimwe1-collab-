@@ -1,0 +1,36 @@
+{
+    "emails": [
+        "muhi.diane@alueducation.com",
+        "diane.m@alumni.alueducation.com",
+        "d.muhimpundu@si.alueducation.com",
+        "si@alueducation.com"
+    ],
+    "credit_cards": [
+        "****-****-****-7356",
+        "****-****-****-0004",
+        "****-****-****-1111"
+    ],
+    "phone_numbers": [
+        "+250 788 123 467",
+        "+1 (202) 555-0182\n0788-555-232\n250788925543",
+        "+250 722 444 999",
+        "4539-4512-0398-7356",
+        "5500 0000 0000 0004",
+        "4111111111111111",
+        "1234-1238",
+        "1111\n9999-9999"
+    ],
+    "urls": [
+        "https://www.alueducation.com",
+        "http://portal.alueducation.com/login",
+        "https://si.alueducation.com/dashboard",
+        "https://payments.example.org/checkout?id=88821",
+        "https://alueducation.com",
+        "http://malicious-site.com"
+    ],
+    "suspicious": [
+        "script tag detected",
+        "sql injection attempt detected",
+        "sql comment injection detected"
+    ]
+}
